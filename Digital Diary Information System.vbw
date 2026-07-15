@@ -1,0 +1,12 @@
+DataReport1 = 0, 0, 0, 0, C, 26, 26, 481, 614, C
+FrmHome = 0, 0, 0, 0, C, 0, 0, 0, 0, C
+Frmshowall = 0, 0, 0, 0, C, 0, 0, 0, 0, C
+Frmadminmodule = 0, 0, 0, 0, C, 0, 0, 0, 0, C
+FrmSearch = 0, 0, 0, 0, C, 0, 0, 0, 0, C
+Frmcontact = 0, 0, 0, 0, C, 0, 0, 0, 0, C
+Frmabout = 0, 0, 0, 0, C, 0, 0, 0, 0, C
+Loginform = 0, 0, 0, 0, C, 0, 0, 0, 0, C
+AddDiaryInfo = 0, 0, 0, 0, C, 0, 0, 0, 0, C
+Frmupdate = 0, 0, 0, 0, C, 0, 0, 0, 0, C
+Frmreport = 0, 0, 0, 0, C, 0, 0, 0, 0, C
+Frmdelete = 0, 0, 0, 0, C, 0, 0, 0, 0, C
